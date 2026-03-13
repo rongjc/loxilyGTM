@@ -1,0 +1,43 @@
+﻿Week,Date,Day,Platform,Type,Title (ZH),Title (EN),Status,Owner,Phase,Priority
+W1,2026-03-16,Mon,知乎,专栏文章,出海产品为什么需要专业本地化工具？——翻译 vs. 本地化的本质区别,Why overseas products need professional localization tools,待发布,Content Marketer,Phase 1,P0
+W1,2026-03-18,Wed,微信公众号,干货长文,2026年出海企业中文本地化完全指南,2026 Complete Guide to Localization for Companies Going Global,待发布,CMO,Phase 1,P0
+W1,2026-03-20,Fri,百度 SEO,落地页优化,核心关键词落地页上线（出海本地化工具、游戏本地化）,Core keyword landing pages live,待发布,CMO,Phase 1,P0
+W2,2026-03-24,Tue,知乎,问题回答,游戏出海需要注意哪些本地化问题？,What localization issues should game devs watch when going global?,待发布,Content Marketer,Phase 1,P0
+W2,2026-03-25,Wed,微信公众号,案例分析,这5个本地化错误正在让你的出海游戏失分,5 localization mistakes costing your game overseas,待发布,CMO,Phase 1,P0
+W2,2026-03-26,Thu,出海社群,调研帖,发起「游戏出海本地化现状」问卷调研,Launch game localization status survey,待发布,CMO,Phase 1,P0
+W3,2026-03-31,Tue,知乎,专栏文章,本地化工具选型指南：Crowdin、Lokalise还是Loxily？,Localization tool comparison: Crowdin vs Lokalise vs Loxily,待发布,Content Marketer,Phase 1,P1
+W3,2026-04-01,Wed,微信公众号,干货长文,游戏国际化 i18n 最佳实践：出海团队必读,Game i18n best practices for global teams,待发布,CMO,Phase 1,P1
+W3,2026-04-03,Fri,百度 SEO,博客文章,什么是游戏本地化管理系统（TMS）？选型必看,What is a game localization TMS?,待发布,CMO,Phase 1,P1
+W4,2026-04-07,Tue,知乎,专栏文章,游戏本地化中的10个文化禁忌,10 cultural taboos in game localization,待发布,Content Marketer,Phase 1,P1
+W4,2026-04-08,Wed,微信公众号,干货长文,游戏出海本地化 ROI 测算：你的本地化投入值不值？,Game localization ROI: Is your investment worth it?,待发布,CMO,Phase 1,P1
+W4,2026-04-10,Fri,全渠道,数据复盘,第一个月内容数据复盘报告（内部）,Month 1 content data review (internal),待发布,CMO,Phase 1,P1
+W5,2026-04-13,Mon,小红书,图文,独立游戏开发者必看｜我用这个工具3天完成了多语言本地化,Indie dev: localized my game in 3 days with this tool,待发布,Content Marketer,Phase 2,P2
+W5,2026-04-14,Tue,知乎,专栏文章,游戏出海的多语言本地化工作流：从代码到发布,Game localization workflow: code to publish,待发布,Content Marketer,Phase 2,P2
+W5,2026-04-15,Wed,微信公众号,案例拆解,案例拆解：某SLG出海游戏本地化改造前后对比,Case study: SLG game localization before vs after,待发布,CMO,Phase 2,P2
+W5,2026-04-16,Thu,小红书,图文,出海游戏开发者工具箱 Vol.1｜本地化篇,Game dev toolkit Vol.1: Localization,待发布,Content Marketer,Phase 2,P2
+W6,2026-04-20,Mon,小红书,图文教程,手把手教你用Loxily完成第一个游戏本地化项目,Step-by-step: Your first game localization with Loxily,待发布,Content Marketer,Phase 2,P2
+W6,2026-04-21,Tue,知乎,问题回答,如何管理多语言游戏版本？,How to manage multilingual game builds?,待发布,Content Marketer,Phase 2,P2
+W6,2026-04-22,Wed,微信公众号,数据洞察,2026年游戏出海本地化现状调研报告,2026 Game Localization Status Report,待发布,CMO,Phase 2,P2
+W6,2026-04-25,Sat,小红书,图文,游戏出海必读：这些本地化细节让你少走弯路,Game localization details that save you detours,待发布,Content Marketer,Phase 2,P2
+W7,2026-04-27,Mon,小红书,图文故事,用户说｜创业团队如何用Loxily节省80%本地化时间,User story: startup saved 80% localization time,待发布,Content Marketer,Phase 2,P2
+W7,2026-04-28,Tue,知乎,专栏文章,为什么游戏本地化不等于翻译？来自100个用户的真实故事,Why game localization != translation: 100 user stories,待发布,Content Marketer,Phase 2,P2
+W7,2026-04-29,Wed,微信公众号,用户故事,创始人自述：我们是如何用Loxily拿下第一批海外用户的,Founder story: how we won our first overseas users with Loxily,待发布,CMO,Phase 2,P2
+W7,2026-05-01,Fri,出海社群,话题讨论,你们游戏公司怎么做本地化的？,How does your game studio handle localization?,待发布,CMO,Phase 2,P2
+W8,2026-05-05,Tue,知乎,专栏文章,游戏本地化平台选型的7个核心维度：技术团队视角,7 dimensions for choosing a game localization platform,待发布,Content Marketer,Phase 2,P2
+W8,2026-05-06,Wed,微信公众号,联合投稿,向白鲸出海投稿：游戏出海本地化趋势与工具选型,Guest post: game localization trends & tool selection,待发布,CMO,Phase 2,P2
+W8,2026-05-08,Fri,全渠道,月度复盘,第二个月数据复盘 + Q2内容策略调整,Month 2 review + Q2 strategy adjustment,待发布,CMO,Phase 2,P2
+W9,2026-05-11,Mon,Bilibili,视频,游戏出海本地化入门｜从0到1的多语言之路（10-15分钟）,Game localization 101: From 0 to multilingual,待发布,CMO,Phase 3,P2
+W9,2026-05-12,Tue,知乎,专栏文章,2026年最值得游戏出海团队关注的本地化技术趋势,2026 localization tech trends for game publishers,待发布,Content Marketer,Phase 3,P2
+W9,2026-05-13,Wed,微信公众号,技术干货,API集成指南：Loxily如何与你的游戏研发工作流无缝对接,API guide: Loxily integration with game dev workflows,待发布,CMO,Phase 3,P2
+W9,2026-05-14,Thu,小红书,图文,游戏出海必看：玩家不喜欢的本地化踩坑指南,Localization pitfalls that players hate,待发布,Content Marketer,Phase 3,P2
+W10,2026-05-19,Tue,知乎,专栏文章,本地化 vs. 全球化：游戏出海的策略选择,Localization vs globalization: strategy choices for game publishers,待发布,Content Marketer,Phase 3,P2
+W10,2026-05-20,Wed,微信公众号,行业报道,出海媒体联合报道：Loxily——让游戏真正说全球语言的AI本地化平台,Media feature: Loxily AI game localization platform,待发布,CMO,Phase 3,P2
+W10,2026-05-21,Thu,Bilibili,视频,5个让海外玩家爱上你游戏的本地化技巧（8分钟）,5 localization tips that make overseas players love your game,待发布,CMO,Phase 3,P2
+W10,2026-05-23,Sat,小红书,图文,出海工具推荐清单 Vol.2｜本地化效率神器,Game dev tools Vol.2: localization power tools,待发布,Content Marketer,Phase 3,P2
+W11,2026-05-26,Tue,知乎,专栏文章,游戏本地化ROI报告：使用AI工具的团队效率高几倍？,Game localization ROI: How much faster are AI-powered teams?,待发布,Content Marketer,Phase 3,P2
+W11,2026-05-27,Wed,微信公众号,限时活动,早鸟专属：Loxily Pro 3个月免费体验，限50个名额,"Early bird: Loxily Pro 3 months free, 50 slots",待发布,CMO,Phase 3,P2
+W11,2026-05-28,Thu,Bilibili,视频,Loxily产品演示：10分钟完成一个完整游戏本地化项目,Loxily demo: complete game localization in 10 minutes,待发布,CMO,Phase 3,P2
+W11,2026-05-29,Fri,小红书,图文,收藏｜游戏出海本地化前后对比，效果太明显了,Save this: game localization before vs after comparison,待发布,Content Marketer,Phase 3,P2
+W12,2026-06-02,Tue,知乎,年度总结,2026年游戏出海本地化年度趋势报告,2026 game localization annual trends report,待发布,Content Marketer,Phase 3,P2
+W12,2026-06-03,Wed,微信公众号,季度总结,Loxily 90天：我们在全球游戏市场学到了什么,Loxily 90 days: What we learned in the global game market,待发布,CMO,Phase 3,P2
+W12,2026-06-05,Fri,全渠道,季度复盘,Q1内容运营完整复盘报告 + Q2策略规划,Q1 full review + Q2 strategy planning,待发布,CMO,Phase 3,P2
