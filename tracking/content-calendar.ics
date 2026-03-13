@@ -1,0 +1,385 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Loxily//GTM Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Loxily GTM - content-calendar
+BEGIN:VEVENT
+UID:92b75f7a-0141-4934-85de-e85827a95e22
+DTSTART:20260316T140000
+DTEND:20260316T160000
+SUMMARY:[知乎] 出海产品为什么需要专业本地化工具？——翻译 vs. 本地化的本质区别
+DESCRIPTION:Platform: 知乎\nType: 专栏文章\nTitle: 出海产品为什么需要专业本地化工具？——翻译 vs. 本地化的本质区别\nEN: Why overseas products need professional localization tools
+CATEGORIES:Content,知乎
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:79de6352-c1a2-4880-b0cc-0b0b814cec35
+DTSTART:20260318T100000
+DTEND:20260318T120000
+SUMMARY:[微信公众号] 2026年出海企业中文本地化完全指南
+DESCRIPTION:Platform: 微信公众号\nType: 干货长文\nTitle: 2026年出海企业中文本地化完全指南\nEN: 2026 Complete Guide to Localization for Companies Going Global
+CATEGORIES:Content,微信公众号
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7ce43b40-5a4b-4716-a4c1-e385e077ca01
+DTSTART:20260320T100000
+DTEND:20260320T120000
+SUMMARY:[百度 SEO] 核心关键词落地页上线（出海本地化工具、游戏本地化）
+DESCRIPTION:Platform: 百度 SEO\nType: 落地页优化\nTitle: 核心关键词落地页上线（出海本地化工具、游戏本地化）\nEN: Core keyword landing pages live
+CATEGORIES:Content,百度 SEO
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6809cd79-6057-4d2a-b20e-f059e43989a9
+DTSTART:20260324T140000
+DTEND:20260324T160000
+SUMMARY:[知乎] 游戏出海需要注意哪些本地化问题？
+DESCRIPTION:Platform: 知乎\nType: 问题回答\nTitle: 游戏出海需要注意哪些本地化问题？\nEN: What localization issues should game devs watch when going global?
+CATEGORIES:Content,知乎
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b09f605b-65db-4a93-a87f-58d06565ba4d
+DTSTART:20260325T100000
+DTEND:20260325T120000
+SUMMARY:[微信公众号] 这5个本地化错误正在让你的出海游戏失分
+DESCRIPTION:Platform: 微信公众号\nType: 案例分析\nTitle: 这5个本地化错误正在让你的出海游戏失分\nEN: 5 localization mistakes costing your game overseas
+CATEGORIES:Content,微信公众号
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ba4d96cf-c5d2-422c-bb41-533f5986f393
+DTSTART:20260326T100000
+DTEND:20260326T120000
+SUMMARY:[出海社群] 发起「游戏出海本地化现状」问卷调研
+DESCRIPTION:Platform: 出海社群\nType: 调研帖\nTitle: 发起「游戏出海本地化现状」问卷调研\nEN: Launch game localization status survey
+CATEGORIES:Content,出海社群
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:09efd51c-1324-4656-b949-7c59b87e0906
+DTSTART:20260331T140000
+DTEND:20260331T160000
+SUMMARY:[知乎] 本地化工具选型指南：Crowdin、Lokalise还是Loxily？
+DESCRIPTION:Platform: 知乎\nType: 专栏文章\nTitle: 本地化工具选型指南：Crowdin、Lokalise还是Loxily？\nEN: Localization tool comparison: Crowdin vs Lokalise vs Loxily
+CATEGORIES:Content,知乎
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:979f7420-79af-409b-8863-9367db052904
+DTSTART:20260401T100000
+DTEND:20260401T120000
+SUMMARY:[微信公众号] 游戏国际化 i18n 最佳实践：出海团队必读
+DESCRIPTION:Platform: 微信公众号\nType: 干货长文\nTitle: 游戏国际化 i18n 最佳实践：出海团队必读\nEN: Game i18n best practices for global teams
+CATEGORIES:Content,微信公众号
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d33e14d6-7ebb-46a8-bf24-48f7b34a7924
+DTSTART:20260403T100000
+DTEND:20260403T120000
+SUMMARY:[百度 SEO] 什么是游戏本地化管理系统（TMS）？选型必看
+DESCRIPTION:Platform: 百度 SEO\nType: 博客文章\nTitle: 什么是游戏本地化管理系统（TMS）？选型必看\nEN: What is a game localization TMS?
+CATEGORIES:Content,百度 SEO
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:02c46aac-9d8b-4d1f-8f21-b17f0b14a927
+DTSTART:20260407T140000
+DTEND:20260407T160000
+SUMMARY:[知乎] 游戏本地化中的10个文化禁忌
+DESCRIPTION:Platform: 知乎\nType: 专栏文章\nTitle: 游戏本地化中的10个文化禁忌\nEN: 10 cultural taboos in game localization
+CATEGORIES:Content,知乎
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9ff8aee7-62b5-497b-9452-02ad084dc97f
+DTSTART:20260408T100000
+DTEND:20260408T120000
+SUMMARY:[微信公众号] 游戏出海本地化 ROI 测算：你的本地化投入值不值？
+DESCRIPTION:Platform: 微信公众号\nType: 干货长文\nTitle: 游戏出海本地化 ROI 测算：你的本地化投入值不值？\nEN: Game localization ROI: Is your investment worth it?
+CATEGORIES:Content,微信公众号
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9753d4a2-2544-420e-8a08-b24206f20ced
+DTSTART:20260410T100000
+DTEND:20260410T120000
+SUMMARY:[全渠道] 第一个月内容数据复盘报告（内部）
+DESCRIPTION:Platform: 全渠道\nType: 数据复盘\nTitle: 第一个月内容数据复盘报告（内部）\nEN: Month 1 content data review (internal)
+CATEGORIES:Content,全渠道
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6471008a-79b0-4e20-81c4-5ea3eccadc02
+DTSTART:20260413T120000
+DTEND:20260413T140000
+SUMMARY:[小红书] 独立游戏开发者必看｜我用这个工具3天完成了多语言本地化
+DESCRIPTION:Platform: 小红书\nType: 图文\nTitle: 独立游戏开发者必看｜我用这个工具3天完成了多语言本地化\nEN: Indie dev: localized my game in 3 days with this tool
+CATEGORIES:Content,小红书
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ee7a8a7d-df78-483a-b816-42c0ddf26683
+DTSTART:20260414T140000
+DTEND:20260414T160000
+SUMMARY:[知乎] 游戏出海的多语言本地化工作流：从代码到发布
+DESCRIPTION:Platform: 知乎\nType: 专栏文章\nTitle: 游戏出海的多语言本地化工作流：从代码到发布\nEN: Game localization workflow: code to publish
+CATEGORIES:Content,知乎
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e8513ef3-f668-451a-85e1-2285bf25940b
+DTSTART:20260415T100000
+DTEND:20260415T120000
+SUMMARY:[微信公众号] 案例拆解：某SLG出海游戏本地化改造前后对比
+DESCRIPTION:Platform: 微信公众号\nType: 案例拆解\nTitle: 案例拆解：某SLG出海游戏本地化改造前后对比\nEN: Case study: SLG game localization before vs after
+CATEGORIES:Content,微信公众号
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9507fdff-3dbe-42f1-ba7d-485f2d4d90ee
+DTSTART:20260416T120000
+DTEND:20260416T140000
+SUMMARY:[小红书] 出海游戏开发者工具箱 Vol.1｜本地化篇
+DESCRIPTION:Platform: 小红书\nType: 图文\nTitle: 出海游戏开发者工具箱 Vol.1｜本地化篇\nEN: Game dev toolkit Vol.1: Localization
+CATEGORIES:Content,小红书
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5cefc2fa-f331-4e15-ba9f-f6385b006560
+DTSTART:20260420T120000
+DTEND:20260420T140000
+SUMMARY:[小红书] 手把手教你用Loxily完成第一个游戏本地化项目
+DESCRIPTION:Platform: 小红书\nType: 图文教程\nTitle: 手把手教你用Loxily完成第一个游戏本地化项目\nEN: Step-by-step: Your first game localization with Loxily
+CATEGORIES:Content,小红书
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:44b18be4-0bfa-4eb4-ad98-486f84b4149e
+DTSTART:20260421T140000
+DTEND:20260421T160000
+SUMMARY:[知乎] 如何管理多语言游戏版本？
+DESCRIPTION:Platform: 知乎\nType: 问题回答\nTitle: 如何管理多语言游戏版本？\nEN: How to manage multilingual game builds?
+CATEGORIES:Content,知乎
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0e981029-bd19-4b97-b01e-8e06f96bf202
+DTSTART:20260422T100000
+DTEND:20260422T120000
+SUMMARY:[微信公众号] 2026年游戏出海本地化现状调研报告
+DESCRIPTION:Platform: 微信公众号\nType: 数据洞察\nTitle: 2026年游戏出海本地化现状调研报告\nEN: 2026 Game Localization Status Report
+CATEGORIES:Content,微信公众号
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:03115553-0a29-4a77-9bf7-4631e6f189a9
+DTSTART:20260425T120000
+DTEND:20260425T140000
+SUMMARY:[小红书] 游戏出海必读：这些本地化细节让你少走弯路
+DESCRIPTION:Platform: 小红书\nType: 图文\nTitle: 游戏出海必读：这些本地化细节让你少走弯路\nEN: Game localization details that save you detours
+CATEGORIES:Content,小红书
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:14f18d61-c2d5-40de-bd5c-d35fe7da4a81
+DTSTART:20260427T120000
+DTEND:20260427T140000
+SUMMARY:[小红书] 用户说｜创业团队如何用Loxily节省80%本地化时间
+DESCRIPTION:Platform: 小红书\nType: 图文故事\nTitle: 用户说｜创业团队如何用Loxily节省80%本地化时间\nEN: User story: startup saved 80% localization time
+CATEGORIES:Content,小红书
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:748618db-f5ad-44d5-a5d5-15e8d3aff23b
+DTSTART:20260428T140000
+DTEND:20260428T160000
+SUMMARY:[知乎] 为什么游戏本地化不等于翻译？来自100个用户的真实故事
+DESCRIPTION:Platform: 知乎\nType: 专栏文章\nTitle: 为什么游戏本地化不等于翻译？来自100个用户的真实故事\nEN: Why game localization != translation: 100 user stories
+CATEGORIES:Content,知乎
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:39032772-c29f-4ef8-9f32-0f9958a670c2
+DTSTART:20260429T100000
+DTEND:20260429T120000
+SUMMARY:[微信公众号] 创始人自述：我们是如何用Loxily拿下第一批海外用户的
+DESCRIPTION:Platform: 微信公众号\nType: 用户故事\nTitle: 创始人自述：我们是如何用Loxily拿下第一批海外用户的\nEN: Founder story: how we won our first overseas users with Loxily
+CATEGORIES:Content,微信公众号
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4cdb1e5c-6248-495a-99a1-313441eee098
+DTSTART:20260501T100000
+DTEND:20260501T120000
+SUMMARY:[出海社群] 你们游戏公司怎么做本地化的？
+DESCRIPTION:Platform: 出海社群\nType: 话题讨论\nTitle: 你们游戏公司怎么做本地化的？\nEN: How does your game studio handle localization?
+CATEGORIES:Content,出海社群
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4633d507-f28e-4423-9e2b-788461c6128f
+DTSTART:20260505T140000
+DTEND:20260505T160000
+SUMMARY:[知乎] 游戏本地化平台选型的7个核心维度：技术团队视角
+DESCRIPTION:Platform: 知乎\nType: 专栏文章\nTitle: 游戏本地化平台选型的7个核心维度：技术团队视角\nEN: 7 dimensions for choosing a game localization platform
+CATEGORIES:Content,知乎
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c03ad3ba-50cf-4f2c-b909-d9013aac0ea7
+DTSTART:20260506T100000
+DTEND:20260506T120000
+SUMMARY:[微信公众号] 向白鲸出海投稿：游戏出海本地化趋势与工具选型
+DESCRIPTION:Platform: 微信公众号\nType: 联合投稿\nTitle: 向白鲸出海投稿：游戏出海本地化趋势与工具选型\nEN: Guest post: game localization trends & tool selection
+CATEGORIES:Content,微信公众号
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:37081bba-3802-4e70-a6e5-0735eb0010b6
+DTSTART:20260508T100000
+DTEND:20260508T120000
+SUMMARY:[全渠道] 第二个月数据复盘 + Q2内容策略调整
+DESCRIPTION:Platform: 全渠道\nType: 月度复盘\nTitle: 第二个月数据复盘 + Q2内容策略调整\nEN: Month 2 review + Q2 strategy adjustment
+CATEGORIES:Content,全渠道
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8d139823-99b9-43c6-a11e-84e9138d6191
+DTSTART:20260511T180000
+DTEND:20260511T200000
+SUMMARY:[Bilibili] 游戏出海本地化入门｜从0到1的多语言之路（10-15分钟）
+DESCRIPTION:Platform: Bilibili\nType: 视频\nTitle: 游戏出海本地化入门｜从0到1的多语言之路（10-15分钟）\nEN: Game localization 101: From 0 to multilingual
+CATEGORIES:Content,Bilibili
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a656b462-b840-4657-972a-c3889ba63d0a
+DTSTART:20260512T140000
+DTEND:20260512T160000
+SUMMARY:[知乎] 2026年最值得游戏出海团队关注的本地化技术趋势
+DESCRIPTION:Platform: 知乎\nType: 专栏文章\nTitle: 2026年最值得游戏出海团队关注的本地化技术趋势\nEN: 2026 localization tech trends for game publishers
+CATEGORIES:Content,知乎
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cbd47ef1-3587-4056-821d-20bb060624df
+DTSTART:20260513T100000
+DTEND:20260513T120000
+SUMMARY:[微信公众号] API集成指南：Loxily如何与你的游戏研发工作流无缝对接
+DESCRIPTION:Platform: 微信公众号\nType: 技术干货\nTitle: API集成指南：Loxily如何与你的游戏研发工作流无缝对接\nEN: API guide: Loxily integration with game dev workflows
+CATEGORIES:Content,微信公众号
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a8459680-ecb0-470f-afa2-faedf6b1e4f1
+DTSTART:20260514T120000
+DTEND:20260514T140000
+SUMMARY:[小红书] 游戏出海必看：玩家不喜欢的本地化踩坑指南
+DESCRIPTION:Platform: 小红书\nType: 图文\nTitle: 游戏出海必看：玩家不喜欢的本地化踩坑指南\nEN: Localization pitfalls that players hate
+CATEGORIES:Content,小红书
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3b8ba080-8c01-4457-9b40-7070f2ef1aa1
+DTSTART:20260519T140000
+DTEND:20260519T160000
+SUMMARY:[知乎] 本地化 vs. 全球化：游戏出海的策略选择
+DESCRIPTION:Platform: 知乎\nType: 专栏文章\nTitle: 本地化 vs. 全球化：游戏出海的策略选择\nEN: Localization vs globalization: strategy choices for game publishers
+CATEGORIES:Content,知乎
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fc03d63e-d091-465e-9c22-a10fc27ae86c
+DTSTART:20260520T100000
+DTEND:20260520T120000
+SUMMARY:[微信公众号] 出海媒体联合报道：Loxily——让游戏真正说全球语言的AI本地化平台
+DESCRIPTION:Platform: 微信公众号\nType: 行业报道\nTitle: 出海媒体联合报道：Loxily——让游戏真正说全球语言的AI本地化平台\nEN: Media feature: Loxily AI game localization platform
+CATEGORIES:Content,微信公众号
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7381f550-ae35-44c0-b1e5-8493e6116442
+DTSTART:20260521T180000
+DTEND:20260521T200000
+SUMMARY:[Bilibili] 5个让海外玩家爱上你游戏的本地化技巧（8分钟）
+DESCRIPTION:Platform: Bilibili\nType: 视频\nTitle: 5个让海外玩家爱上你游戏的本地化技巧（8分钟）\nEN: 5 localization tips that make overseas players love your game
+CATEGORIES:Content,Bilibili
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3912e0d7-623b-4164-9894-da32c0b8852c
+DTSTART:20260523T120000
+DTEND:20260523T140000
+SUMMARY:[小红书] 出海工具推荐清单 Vol.2｜本地化效率神器
+DESCRIPTION:Platform: 小红书\nType: 图文\nTitle: 出海工具推荐清单 Vol.2｜本地化效率神器\nEN: Game dev tools Vol.2: localization power tools
+CATEGORIES:Content,小红书
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b288abdc-da69-4701-ab46-f88e1fa7253f
+DTSTART:20260526T140000
+DTEND:20260526T160000
+SUMMARY:[知乎] 游戏本地化ROI报告：使用AI工具的团队效率高几倍？
+DESCRIPTION:Platform: 知乎\nType: 专栏文章\nTitle: 游戏本地化ROI报告：使用AI工具的团队效率高几倍？\nEN: Game localization ROI: How much faster are AI-powered teams?
+CATEGORIES:Content,知乎
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:dada2987-b9fc-473d-833f-1c7e1dc0161a
+DTSTART:20260527T100000
+DTEND:20260527T120000
+SUMMARY:[微信公众号] 早鸟专属：Loxily Pro 3个月免费体验，限50个名额
+DESCRIPTION:Platform: 微信公众号\nType: 限时活动\nTitle: 早鸟专属：Loxily Pro 3个月免费体验，限50个名额\nEN: Early bird: Loxily Pro 3 months free, 50 slots
+CATEGORIES:Content,微信公众号
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:46742550-154a-4b1e-ad02-fde6c3989986
+DTSTART:20260528T180000
+DTEND:20260528T200000
+SUMMARY:[Bilibili] Loxily产品演示：10分钟完成一个完整游戏本地化项目
+DESCRIPTION:Platform: Bilibili\nType: 视频\nTitle: Loxily产品演示：10分钟完成一个完整游戏本地化项目\nEN: Loxily demo: complete game localization in 10 minutes
+CATEGORIES:Content,Bilibili
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c80bfe8b-7d83-4a56-8645-10d67fe311eb
+DTSTART:20260529T120000
+DTEND:20260529T140000
+SUMMARY:[小红书] 收藏｜游戏出海本地化前后对比，效果太明显了
+DESCRIPTION:Platform: 小红书\nType: 图文\nTitle: 收藏｜游戏出海本地化前后对比，效果太明显了\nEN: Save this: game localization before vs after comparison
+CATEGORIES:Content,小红书
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:156450b7-d7b5-4c2d-b363-924466367263
+DTSTART:20260602T140000
+DTEND:20260602T160000
+SUMMARY:[知乎] 2026年游戏出海本地化年度趋势报告
+DESCRIPTION:Platform: 知乎\nType: 年度总结\nTitle: 2026年游戏出海本地化年度趋势报告\nEN: 2026 game localization annual trends report
+CATEGORIES:Content,知乎
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:666405a6-e439-4889-b291-225566645af0
+DTSTART:20260603T100000
+DTEND:20260603T120000
+SUMMARY:[微信公众号] Loxily 90天：我们在全球游戏市场学到了什么
+DESCRIPTION:Platform: 微信公众号\nType: 季度总结\nTitle: Loxily 90天：我们在全球游戏市场学到了什么\nEN: Loxily 90 days: What we learned in the global game market
+CATEGORIES:Content,微信公众号
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:749a35a4-ebec-4c56-90d9-8e027b3e4130
+DTSTART:20260605T100000
+DTEND:20260605T120000
+SUMMARY:[全渠道] Q1内容运营完整复盘报告 + Q2策略规划
+DESCRIPTION:Platform: 全渠道\nType: 季度复盘\nTitle: Q1内容运营完整复盘报告 + Q2策略规划\nEN: Q1 full review + Q2 strategy planning
+CATEGORIES:Content,全渠道
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
